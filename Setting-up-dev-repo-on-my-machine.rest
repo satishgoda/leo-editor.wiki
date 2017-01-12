@@ -1,22 +1,44 @@
-Console commands::
+.. contents::
+  :backlinks: top
+
+Console commands
+===============
+
+Clone from upstream
+++++++++++++++++++
+
+upstream::
 
     git clone https://github.com/leo-editor/leo-editor.git
-    ls
     cd leo-editor/
     git remote -v
     git remote rename origin upstream
     git remote -v
+
+Clone from origin
+++++++++++++++++++
+
+origin::
+
     git remote add origin https://github.com/satishgoda/leo-editor.git
     git remote -v
     git branch 
     tig
     git fetch origin master
     git checkout origin/master 
-    tig
-    git checkout -b mater
-    tig
+
+Fix detached head::
+
+    git checkout -b master
+
+Bring origin upto date with upstream::
+
     git rebase upstream/master 
-    tig
+
     git pull upstream master --tags
+
+Keep origin in sync with upstream::
+
     git push origin master 
     git push origin master --tags
+
