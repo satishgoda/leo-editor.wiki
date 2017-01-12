@@ -1,0 +1,22 @@
+Console commands::
+
+    git clone https://github.com/leo-editor/leo-editor.git
+    ls
+    cd leo-editor/
+    git remote -v
+    git remote rename origin upstream
+    git remote -v
+    git remote add origin https://github.com/satishgoda/leo-editor.git
+    git remote -v
+    git branch 
+    tig
+    git fetch origin master
+    git checkout origin/master 
+    tig
+    git checkout -b mater
+    tig
+    git rebase upstream/master 
+    tig
+    git pull upstream master --tags
+    git push origin master 
+    git push origin master --tags
